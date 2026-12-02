@@ -43,29 +43,6 @@
     ]
   },
   {
-    "listing": "/equipe.html",
-    "items": [
-      "/fiches/Chercheurs/JPBoucher.html",
-      "/fiches/Chercheurs/MPigeon.html",
-      "/fiches/Chercheurs/RoxaneTurcotte.html",
-      "/fiches/Actuels1/OTchuisseu.html",
-      "/fiches/Actuels1/GPrudent.html",
-      "/fiches/Actuels1/IroKouarfate.html",
-      "/fiches/Actuels1/JiaruiChen.html",
-      "/fiches/Actuels1/LanWang.html",
-      "/fiches/Actuels1/MDialufuma.html",
-      "/fiches/Actuels1/VignySidjui.html"
-    ]
-  },
-  {
-    "listing": "/bourses.html",
-    "items": [
-      "/bourses/new/MSc2024.html",
-      "/bourses/new/PhD2024.html",
-      "/bourses/new/Retour2024.html"
-    ]
-  },
-  {
     "listing": "/anciens.html",
     "items": [
       "/fiches/Diplomes1/RaissaCoulibaly.html",
@@ -85,6 +62,29 @@
       "/fiches/Diplomes1/SebastienJessup.html",
       "/fiches/Diplomes1/NMeraihi.html",
       "/fiches/Diplomes1/ACrainic.html"
+    ]
+  },
+  {
+    "listing": "/bourses.html",
+    "items": [
+      "/bourses/new/MSc2024.html",
+      "/bourses/new/PhD2024.html",
+      "/bourses/new/Retour2024.html"
+    ]
+  },
+  {
+    "listing": "/equipe.html",
+    "items": [
+      "/fiches/Chercheurs/JPBoucher.html",
+      "/fiches/Chercheurs/MPigeon.html",
+      "/fiches/Chercheurs/RoxaneTurcotte.html",
+      "/fiches/Actuels1/OTchuisseu.html",
+      "/fiches/Actuels1/GPrudent.html",
+      "/fiches/Actuels1/IroKouarfate.html",
+      "/fiches/Actuels1/JiaruiChen.html",
+      "/fiches/Actuels1/LanWang.html",
+      "/fiches/Actuels1/MDialufuma.html",
+      "/fiches/Actuels1/VignySidjui.html"
     ]
   },
   {

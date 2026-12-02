@@ -26,7 +26,7 @@ name = "G.Prudent"
 
 **Mémoire de maitrise**:
 
-Prudent, Gabriel (2026), « à venir » Dir.: Roxane Turcotte, Mémoire. Montréal (Québec, Canada), Université du Québec à Montréal, Maîtrise en mathématiques.  
+Prudent, Gabriel (...), « Influence de la dépendance de queue sur la prédiction multivariée des réserves individuelles en assurance non-vie » Dir.: Roxane Turcotte, Mémoire. Montréal (Québec, Canada), Université du Québec à Montréal, Maîtrise en mathématiques.  
 
 
 
